@@ -1,0 +1,16 @@
+qid,question,pages,type,reference_answer
+q01,In what year did Airbnb launch and how many listings does it have?,24,fact,"2008; 3 млн оголошень у понад 191 країні"
+q02,How many orders did TOMS receive on the day the LA Times article about it was published?,100,fact,"2200 замовлень, хоча в наявності було лише ~160 пар"
+q03,What share of its own electricity does the New Belgium Brewing brewery in Fort Collins produce?,94,fact,"майже 20 % (сонячні панелі та стічні води)"
+q04,When and to whom was the first North American patent granted?,47,fact,"1641 р., Samuel Winslow, спосіб виробництва солі"
+q05,What is bootstrapping?,41;64;75,definition,"фінансування власними коштами, працею, зв'язками та бартером для мінімізації витрат"
+q06,What is a disruptive technology?,23;24;25,definition,"технологія, що витісняє усталені процеси, продукти й системи (приклад Airbnb)"
+q07,Who is a serial entrepreneur?,12;25;61;75,definition,"підприємець, який започатковує (і продає) кілька підприємницьких проєктів"
+q08,How did Roxanne Quimby's business start and what did she do after selling Burt's Bees?,4;5,multi_page,"почала з виготовлення свічок, що виросло в Burt's Bees; після продажу Clorox подарувала землю під заповідник у Мені і створила My Pasta Art"
+q09,Where did Gordon Moore work before co-founding Intel and what is his reported net worth?,63;64,multi_page,"Shockley Semiconductor (1956), потім Fairchild Semiconductor; статок $10,6 млрд (жовтень 2019)"
+q10,Why might founders keep their regular jobs while building a startup?,4,paraphrase,"щоб зменшити особистий фінансовий ризик, поки проєкт не дає доходу (приклад Warby Parker)"
+q11,According to research on twins how much of entrepreneurial behaviour is inherited?,45,paraphrase,"близько 40 % (природа), 60 % — набуте (виховання)"
+q12,Which hat in the Six Thinking Hats method plays the devil's advocate?,128,fact,"Black Hat (чорний капелюх): логіка й обережність"
+q13,How much did Clorox pay to acquire Burt's Bees?,,unanswerable,
+q14,How many monthly active users does Evernote have?,,unanswerable,
+q15,In what year did Warby Parker hold its initial public offering?,,unanswerable,
