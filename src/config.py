@@ -13,8 +13,8 @@ CHUNKS = {"A": (192, 24), "B": (384, 48)}  # (chunk_size, chunk_overlap) у то
 LLM_MODEL = "qwen2.5:3b"                   # основна LLM (Ollama)
 LLM_MODEL_2 = "llama3.2:3b"                # друга LLM для експерименту Е13
 
-BEST_CHUNKS = "B"      # краща конфігурація чанків; уточнюється на кроці 6
-SEARCH = "dense"       # метод пошуку: "dense" | "bm25" | "hybrid"; крок 6
+BEST_CHUNKS = 'B'      # краща конфігурація чанків; уточнюється на кроці 6
+SEARCH = 'hybrid'       # метод пошуку: "dense" | "bm25" | "hybrid"; крок 6
 TOP_K = 4              # кількість чанків у контексті; крок 6
-THRESHOLD = 0.0        # поріг відмови за схожістю top-1; крок 6
+THRESHOLD = 0.4        # поріг відмови за схожістю top-1; крок 6
 SEED = VARIANT

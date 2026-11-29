@@ -37,7 +37,7 @@ Entrepreneurship (OpenStax, 2020, CC BY 4.0), https://openstax.org/details/books
 | Чанки A; B | 192/24; 384/48 токенів |
 | LLM | qwen2.5:3b (Ollama), temperature = 0, seed = 11 |
 | Додатковий експеримент | Е13: дві різні LLM (qwen2.5:3b і llama3.2:3b) |
-| Краща конфігурація, пошук, TOP_K, THRESHOLD | уточнюються на кроці 6 |
+| Краща конфігурація, пошук, TOP_K, THRESHOLD | B, hybrid, 4, 0.4 (крок 6) |
 
 ## Прогноз
 
