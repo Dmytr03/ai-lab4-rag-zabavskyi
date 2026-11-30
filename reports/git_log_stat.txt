@@ -1,0 +1,121 @@
+commit c9975798abdd1e98b5277db791b03edd20d55c5e
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   22.11.2026 00:16
+
+    крок 1: структура проєкту та параметри варіанта
+
+ .gitignore       |  6 ++++++
+ README.md        | 16 ++++++++++++++++
+ requirements.txt | 12 ++++++++++++
+ src/config.py    | 20 ++++++++++++++++++++
+ 4 files changed, 54 insertions(+)
+
+commit 1cd13fb5dd44a720b3227a4462d2ca6c4942b7b9
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   22.11.2026 18:39
+
+    крок 2: вилучення тексту і статистика токенів
+
+ README.md                              |   5 +++-
+ data/document.pdf                      | Bin 0 -> 72097084 bytes
+ data/pages.json                        |   1 +
+ reports/figures/01_tokens_per_page.png | Bin 0 -> 35116 bytes
+ src/ingest.py                          |  46 +++++++++++++++++++++++++++++++++
+ 5 files changed, 51 insertions(+), 1 deletion(-)
+
+commit a574f3b6e9e95fcbbbb24e6e76f9d75ccf289b1e
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   23.11.2026 00:18
+
+    крок 3: чанкінг A і B
+
+ data/chunks_A.json                   |   1 +
+ data/chunks_B.json                   |   1 +
+ reports/figures/02_chunk_lengths.png | Bin 0 -> 35194 bytes
+ src/chunking.py                      |  37 +++++++++++++++++++++++++++++++++++
+ 4 files changed, 39 insertions(+)
+
+commit 8618e450c63bcf772a57691ac90fe2ed8e54c7d5
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   23.11.2026 10:45
+
+    крок 4: векторний індекс
+
+ src/index.py | 31 +++++++++++++++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+
+commit dd2eeaec27d153329736dc9acade715225cc53bc
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   24.11.2026 00:24
+
+    крок 5: еталонні запитання і прогноз
+
+ README.md          | 53 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ eval/questions.csv | 16 ++++++++++++++++
+ 2 files changed, 69 insertions(+)
+
+commit 6c3b428d16bcdfdd7284d08cf70c813ddf82298b
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   29.11.2026 23:07
+
+    крок 6: метрики пошуку, вибір k і порогу
+
+ README.md                          |   2 +-
+ eval/retrieval_metrics.csv         |   7 +++
+ eval/retrieval_ranks.csv           |  13 +++++
+ eval/top1_scores.csv               |  31 ++++++++++
+ reports/figures/03_hit_at_k.png    | Bin 0 -> 42841 bytes
+ reports/figures/04_top1_scores.png | Bin 0 -> 36437 bytes
+ src/config.py                      |   6 +-
+ src/eval_retrieval.py              | 113 +++++++++++++++++++++++++++++++++++++
+ 8 files changed, 168 insertions(+), 4 deletions(-)
+
+commit d75b708c0a5b5df99e1abe190df3945dad590849
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   30.11.2026 22:16
+
+    крок 7: RAG-ланцюжок і відповіді
+
+ eval/answers.csv | 108 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ src/rag.py       |  79 ++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 187 insertions(+)
+
+commit 34e184b4a5340893db20ed2de7d09d1c5175427f
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   30.11.2026 22:52
+
+    крок 8: розмітка, метрики відповідей, експеримент
+
+ eval/answer_metrics.csv              |   3 +
+ eval/answers_e13.csv                 |  16 ++++++
+ eval/answers_e13_labeled.csv         |  16 ++++++
+ eval/answers_labeled.csv             | 108 +++++++++++++++++++++++++++++++++++
+ eval/experiment_e13.csv              |   3 +
+ reports/figures/05_answer_labels.png | Bin 0 -> 22231 bytes
+ reports/figures/06_latency.png       | Bin 0 -> 16596 bytes
+ reports/figures/08_e13_two_llms.png  | Bin 0 -> 41877 bytes
+ src/eval_answers.py                  |  57 ++++++++++++++++++
+ src/experiment.py                    |  62 ++++++++++++++++++++
+ 10 files changed, 265 insertions(+)
+
+commit 29a493d4d1a5287efe00a7f04cb4f8c8e30e2b6b
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   30.11.2026 23:04
+
+    крок 9: аналіз помилок і висновки
+
+ README.md | 24 +++++++++++++++++++++++-
+ 1 file changed, 23 insertions(+), 1 deletion(-)
+
+commit cacdc797bbd08862edf99b748e675ff673082b90
+Author: Zabavskyi Dmytro <dmytro.zabavskyi.pz.2023@lpnu.ua>
+Date:   30.11.2026 23:10
+
+    крок 10: UML-діаграми та історія комітів
+
+ docs/uml_components.puml           |  69 +++++++++++++++++++++++++++++++++++++
+ docs/uml_sequence.puml             |  41 ++++++++++++++++++++++
+ reports/figures/uml_components.png | Bin 0 -> 42652 bytes
+ reports/figures/uml_sequence.png   | Bin 0 -> 41638 bytes
+ src/git_timeline.py                |  23 +++++++++++++
+ 5 files changed, 133 insertions(+)
