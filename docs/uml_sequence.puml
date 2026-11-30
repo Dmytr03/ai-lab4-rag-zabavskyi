@@ -1,0 +1,41 @@
+@startuml uml_sequence
+' Один виклик ask() для конфігурації, обраної на кроці 6 (значення з src/config.py)
+!$BEST = "B"
+!$SEARCH = "hybrid"
+!$TOPK = "4"
+!$TAU = "0.40"
+skinparam defaultFontSize 11
+title Послідовність виклику ask() (конфігурація $BEST, пошук $SEARCH, k = $TOPK, τ = $TAU)
+
+actor "main (rag.py)" as U
+participant "ask()" as ASK
+participant "retrieve()" as RET
+participant "InMemoryVectorStore\nindex/$BEST.json" as VS
+participant "HuggingFaceEmbeddings\nall-mpnet-base-v2" as EMB
+participant "BM25Okapi" as BM
+participant "rag_chain\n(rag_prompt | llm | StrOutputParser)" as CH
+participant "ChatOllama\nqwen2.5:3b, T = 0, seed = 11\nnum_predict = 400" as LLM
+
+U -> ASK : ask(question, store, k = $TOPK, threshold = $TAU)
+ASK -> RET : retrieve(question, store, k = $TOPK)
+RET -> VS : similarity_search_with_score(question, k = 10)
+VS -> EMB : embed_query(question)
+EMB --> VS : вектор 768, нормований
+VS --> RET : 10 пар (Document, cos)
+opt SEARCH = "hybrid" або "bm25"
+  RET -> BM : bm25_ranking(BM25, IDS, question)
+  BM --> RET : 10 chunk_id
+  RET -> RET : rrf(dense, lex, k = 60)
+end
+RET --> ASK : docs[:$TOPK], top1 (dense)
+alt top1 < THRESHOLD ($TAU)
+  ASK --> U : "НЕМАЄ У ДОКУМЕНТІ", [], t_retr, 0
+else top1 >= THRESHOLD
+  ASK -> ASK : format_docs(docs) → "[стор. N] текст"
+  ASK -> CH : invoke({context, question})
+  CH -> LLM : системна інструкція + контекст + питання
+  LLM --> CH : відповідь з [стор. N] (≤ 400 токенів)
+  CH --> ASK : text
+  ASK --> U : text, pages, t_retr, t_gen
+end
+@enduml

@@ -1,0 +1,69 @@
+@startuml uml_components
+!pragma layout smetana
+' Варіант 11: Entrepreneurship (OpenStax), all-mpnet-base-v2, чанки A 192/24 і B 384/48
+' Значення нижче збігаються з src/config.py після кроку 6
+!$BEST = "B"
+!$SEARCH = "hybrid"
+!$TOPK = "4"
+!$TAU = "0.40"
+skinparam componentStyle rectangle
+skinparam defaultFontSize 11
+title RAG-рішення, варіант 11: компоненти і потоки даних
+
+node "Hugging Face" as HF {
+  component "sentence-transformers/all-mpnet-base-v2\nd = 768, max_seq_length = 384" as EMB
+}
+node "Ollama (Colab, CPU)" as OLL {
+  component "qwen2.5:3b\n(основна LLM)" as LLM1
+  component "llama3.2:3b\n(Е13)" as LLM2
+}
+
+package "Етап індексації (один раз)" {
+  artifact "data/document.pdf" as PDF
+  component "src/ingest.py\nload_pages(), clean()" as ING
+  artifact "data/pages.json" as PAGES
+  component "src/chunking.py\nmake_chunks()\nRecursiveCharacterTextSplitter" as CHK
+  artifact "data/chunks_A.json\n(192/24)" as CA
+  artifact "data/chunks_B.json\n(384/48)" as CB
+  component "src/index.py\nget_embeddings(), load_store()\nInMemoryVectorStore" as IDX
+  database "index/A.json\nindex/B.json" as INDEX
+}
+
+package "Етап відповіді на запитання" {
+  component "src/config.py\nBEST_CHUNKS = $BEST, SEARCH = $SEARCH\nTOP_K = $TOPK, THRESHOLD = $TAU" as CFG
+  component "src/rag.py\nask(), retrieve(), format_docs()\nrag_prompt | llm | StrOutputParser()\nnum_predict = 400" as RAG
+  component "BM25Okapi (rank_bm25)\nrrf(k = 60)" as BM
+}
+
+package "Оцінювання" {
+  artifact "eval/questions.csv\n15 запитань" as QS
+  component "src/eval_retrieval.py\nHit@k, MRR" as ER
+  component "src/eval_answers.py\nправильність, галюцинації" as EA
+  component "src/experiment.py\nЕ13: дві LLM" as EXP
+  artifact "eval/answers*.csv" as ANS
+}
+
+PDF --> ING
+ING --> PAGES
+PAGES --> CHK
+CHK --> CA
+CHK --> CB
+CA --> IDX
+CB --> IDX
+IDX ..> EMB : encode passages
+IDX --> INDEX
+
+CFG ..> RAG
+INDEX --> RAG : load_store($BEST)
+RAG ..> EMB : encode query
+RAG --> BM : SEARCH = hybrid
+RAG ..> LLM1 : invoke(context, question)
+EXP ..> LLM2
+QS --> ER
+INDEX --> ER
+QS --> RAG
+RAG --> ANS
+ANS --> EA
+ANS --> EXP
+EXP --> RAG : ask(chain = llama)
+@enduml
