@@ -1,0 +1,108 @@
+qid,mode,answer,pages,t_retr,t_gen,label,citation_ok
+q01,rag,Airbnb launched in 2008 and it has 3 million listings. [стор. 24],24;22;22;131,0.169,119.092,correct,1.0
+q01,llm,"Airbnb launched in 2008. As of 2023, the number of listings on Airbnb is in the millions, but the exact number is constantly changing as new listings are added and existing ones are removed.",,0.0,12.534,partial,
+q02,rag,"На день, коли була опублікована стаття про нову стартап ТОМС в LA Times, вони отримали 2,200 замовлень. [стор. 100]",100;123;99;21,0.313,139.907,correct,1.0
+q02,llm,"I'm sorry, but I don't have enough information to answer your question. The number of orders received by TOMS on the day the LA Times article was published would depend on various factors such as the timing of the article's publication, the day of the week, and the specific day within that week. Without access to TOMS' sales data and the exact date of the LA Times article's publication, I cannot provide an accurate number. If you have access to this information, I would be able to help you calculate the number of orders.",,0.0,20.046,refusal_wrong,
+q03,rag,НЕМАЄ У ДОКУМЕНТІ,,0.173,0.0,refusal_wrong,
+q03,llm,"I don't have specific information about the exact share of electricity produced by New Belgium Brewing in Fort Collins that I can provide with certainty. New Belgium Brewing is known for its commitment to sustainability and renewable energy, but the exact percentage of its own electricity production is not publicly available in my current knowledge base.
+
+New Belgium Brewing has been a leader in using renewable energy, particularly wind power, to power their facilities. They have installed wind turbines on their brewery property in Fort Collins, Colorado, which helps to offset their energy needs. However, the precise percentage of their total electricity needs that these wind turbines cover is not widely documented.
+
+For the most accurate and up-to-date information, I would recommend checking New Belgium Brewing's official website or contacting them directly. They are likely to have more detailed information about their energy production and usage.",,0.0,29.21,refusal_wrong,
+q04,rag,Першо Nordoamerickої патенту було надано 1641 року в Massachusetts General Court відповідно до патенту на нову процедуру для виробництва солі від Саамела Вінзла. [стор. 50],51;47;50;50,0.091,138.816,partial,0.0
+q04,llm,"The first North American patent was granted in 1791. It was granted to Samuel Hopkins for his process of making potash and pearl ash by a new and better method. This patent was issued by the United States Patent Office, which was established in 1790, making it the first national patent office in the world.",,0.0,14.383,hallucination,
+q05,rag,НЕМАЄ У ДОКУМЕНТІ,,0.1,0.0,refusal_wrong,
+q05,llm,"Bootstrapping is a statistical method used to estimate the variability of a statistic by repeating the process of sampling and calculating the statistic multiple times. The basic idea is to use the data itself to estimate the sampling distribution of a statistic, rather than relying on theoretical distributions.
+
+Here are some key points about bootstrapping:
+
+1. **Purpose**: Bootstrapping is used to estimate the sampling distribution of a statistic, which can be used to calculate confidence intervals, perform hypothesis testing, or estimate the standard error of a statistic.
+
+2. **Process**: The process involves resampling the original data with replacement to create multiple ""bootstrap"" samples. The statistic of interest is then calculated for each of these bootstrap samples.
+
+3. **Advantages**: Bootstrapping is non-parametric, meaning it does not rely on assumptions about the underlying distribution of the data. It is also relatively easy to implement and can be used for a wide range of statistics and data types.
+
+4. **Disadvantages**: While bootstrapping is flexible and can be applied to many situations, it can be computationally intensive, especially with large datasets or complex models. Additionally, it does not provide a direct estimate of the sampling distribution, which can be a limitation in some cases.
+
+5. **Applications**: Bootstrapping is widely used in statistics, econometrics, machine learning, and other fields where traditional methods might be difficult or impractical to apply.
+
+Bootstrapping is a powerful tool in statistical analysis, providing a way to understand the variability of a statistic without making strong assumptions about the underlying data distribution.",,0.0,53.839,wrong,
+q06,rag,"Диспретивна технологія - це технологія, яка, після впровадження, змінює встановлені патерні, процеси та системи, які були підтримані через час. Такі технології можуть стати суперечкою зі старшими істотними технологіями, які вже були використані. Наприклад, Airbnb - це компанія, яка угрожає встановленому сектору гостінниц, з'єднувайчи персональні ресурси з людьми, які хочуть ці ресурси.",130;134;23;134,0.093,160.059,correct,1.0
+q06,llm,"A disruptive technology is a new technology that changes the way people live, work, and interact with each other. It often challenges the existing market structures and disrupts the established industries or business models. Disruptive technologies typically start as innovations that are initially seen as inferior or less capable than existing solutions, but over time, they can become superior and eventually dominate the market.
+
+Key characteristics of disruptive technologies include:
+
+1. **Initial Niche Position**: They often start in a niche market or with a small, specialized user base.
+2. **Lower Quality Initially**: Disruptive technologies are often initially of lower quality or less sophisticated than existing solutions.
+3. **Simpler and More User-Friendly**: They tend to be simpler, more user-friendly, and easier to use than established products.
+4. **Lower Cost**: Disruptive technologies are often cheaper to produce and purchase.
+5. **New Market Entry**: They often enter a market that is not currently served by existing technologies or they enter a market with a different set of customers.
+6. **Gradual Adoption**: Initially, they may be adopted by early adopters or early majority users, but they eventually become mainstream.
+
+Examples of disruptive technologies include the personal computer, the smartphone, and the internet. Each of these technologies disrupted established industries and fundamentally changed the way people interact with technology and each other.",,0.0,49.188,correct,
+q07,rag,"Serial entrepreneur - це економічний особист, який стає учасником виконання багатох ентропервенстових випробувань. [стор. 25]",25;25;75;2,0.1,132.674,partial,1.0
+q07,llm,"A serial entrepreneur is an individual who has started multiple successful businesses over their career. The term ""serial"" implies that these individuals have a pattern or a tendency to start and operate multiple ventures, often in different industries or sectors. Serial entrepreneurs typically have a strong drive and passion for creating and growing businesses, and they often share certain characteristics such as resilience, adaptability, and a high level of creativity.
+
+Some key points about serial entrepreneurs include:
+
+1. **Experience and Learning**: They often learn from their previous ventures and apply these lessons to their next business. This can lead to more efficient and successful operations in their subsequent ventures.
+
+2. **Risk Tolerance**: Serial entrepreneurs are generally more comfortable with risk and uncertainty compared to those who have only started one business. They often have a higher tolerance for failure and are willing to pivot or change strategies when necessary.
+
+3. **Networking**: They often build extensive networks of contacts, which can be beneficial for their new ventures. These networks can provide resources, advice, and opportunities.
+
+4. **Innovation**: They often bring innovative ideas to their businesses, which can be a significant advantage in today's competitive market.
+
+5. **Diverse Skill Set**: Serial entrepreneurs often have a diverse skill set, including business management, marketing, finance, and sometimes technical skills, depending on the nature of their ventures.
+
+Examples of well-known serial entrepreneurs include Mark Zuckerberg (Facebook), Larry Page and Sergey Brin (Google), and Reed Hastings (Netflix).",,0.0,53.725,correct,
+q08,rag,"Роанна Квімбі почала своє бізнес зі свіжих свіжок Бurt's Bees. Після продажу Burt's Bees Квімбі продовживала своє бажання заради природою в северній Мэйні, надавши землю та гроші для створення зоологічного угоди та захисту землі від розробки. Після продажу Burt's Bees Квімбі продовживала своє бажання стати кейс- entrepreneurer, створювала паста-бізнес My Pasta Art, щоб збільшити можливості роботи для людей в северній Мэйні, та підтримувала туризм, щоб збільшити кількість людей, які могли взуттівати регіон своїми красивими природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними природними",5;4;4;17,0.172,189.768,partial,1.0
+q08,llm,"Roxanne Quimby started her business with Burt's Bees, which was initially a small, family-owned company. She began her journey with Burt's Bees in 1984 when she was working as a sales representative for the company. Over time, she became a key figure in the company's success and eventually took over as the CEO in 1995. Burt's Bees was known for its natural skincare and beauty products, and under Roxanne Quimby's leadership, the company expanded its product line and distribution channels.
+
+After selling Burt's Bees, Roxanne Quimby did not immediately retire or stop her involvement in the beauty industry. Instead, she continued to be involved in the beauty sector, though her specific ventures after Burt's Bees are not widely documented. She has been known to invest in and support other beauty-related businesses and initiatives. One of her notable ventures post-Burt's Bees was her involvement in the creation of the ""Beauty for Change"" initiative, which aimed to empower women and girls in developing countries through beauty education and entrepreneurship.",,0.0,42.62,hallucination,
+q09,rag,"Гордон Мооу працював перед кofounderством Intel на компанії Shockley Semiconductor. Його відомий натхнений бізнесмен, який відомий як ""creator of Moore's Law на експоненційному розширенні одного сільдематичного чипу разом зійснується разом з годинним працездатністю, використовував свої знання з фізичного та хімічного факультетів Технічної академії Каліфорнії для розвитку сільдематичного промислового сектора. Його відомий натхнений бізнесмен, який відомий як ""creator of Moore's Law на експоненційному розширенні одного сільдематичного чипу разом зійснується разом з годинним працездатністю, використовував свої знання з фізичного та хімічного факультетів Технічної академії Каліфорнії для розвитку сільдематичного промислового сектора. Його відомий натхнений бізнесмен, який відомий як ""creator of Moore's Law на експоненційному розширенні одного сі",64;63;145;64,0.125,178.054,partial,1.0
+q09,llm,"Gordon Moore worked at Shockley Semiconductor Laboratory before co-founding Intel with Robert Noyce. Shockley Semiconductor Laboratory was a company founded by William Shockley, who is known for inventing the transistor. Gordon Moore and Robert Noyce were among the original employees of Shockley Semiconductor Laboratory, but they left the company due to conflicts with William Shockley's management style.
+
+Gordon Moore is famously known for coining the term ""Moore's Law,"" which refers to the observation that the number of transistors on integrated circuits doubles approximately every two years. This observation has been a guiding principle in the semiconductor industry for decades.
+
+Regarding his net worth, Gordon Moore's reported net worth varies depending on the source and the time period. As of 2023, Gordon Moore's net worth is estimated to be around $1.5 billion. However, this figure can fluctuate based on various factors, including changes in stock prices and other investments.",,0.0,36.212,partial,
+q10,rag,"Основною причине, по якій основуються фondaції, щоб діяти за рахунок своїх регулярних роботів, є те, що вони хочуть зберегти свій захистний рівень, який надається відповідальності за своєй основної роботи. Це дозволяє фонарцям зберігати свій континентальний рівень зв'язку з клієнтами або користувачами, які можуть бути важливі для нового бренду. Також це дозволяє фонарцям зберігати свій захистний рівень, який надається відповідальності за своєю основною роботи.",4;106;60;22,0.12,170.514,partial,1.0
+q10,llm,"Founders may choose to keep their regular jobs while building a startup for several reasons, including:
+
+1. **Financial Stability**: Keeping a regular job provides a steady income stream, which is crucial for covering daily expenses, paying off startup costs, and maintaining the team. This financial stability can be vital, especially during the early stages of a startup when cash flow can be unpredictable.
+
+2. **Access to Resources**: Many regular jobs provide access to resources, networks, and expertise that can be beneficial for a startup. Founders might have access to office space, equipment, and even mentors or advisors who can offer guidance and support.
+
+3. **Time Management**: A regular job allows founders to manage their time more effectively. They can allocate more time and energy to their startup by balancing their responsibilities between their regular job and their startup.
+
+4. **Legal and Regulatory Compliance**: In many jurisdictions, founders are required to comply with various legal and regulatory requirements. Keeping a regular job can help them stay compliant with these requirements, such as filing taxes, adhering to employment laws, and managing their personal and professional identities.
+
+5. **Networking Opportunities**: Regular jobs often provide networking opportunities that can be leveraged for future business opportunities. Founders can use these connections to find potential customers, partners, or investors.
+
+6. **Avoiding Burnout**: Starting a startup can be extremely demanding and stressful. Keeping a regular job can help founders avoid burnout, which can be detrimental to their health and well-being, and potentially to their startup's success.
+
+7. **Flexibility**: Some founders might prefer to keep their regular job for flexibility. They might want to maintain their current lifestyle and responsibilities while they focus on their startup.
+
+8. **Avoiding Legal Issues**: Starting a business can sometimes lead to legal issues, such as conflicts of interest or potential lawsuits. Keeping a regular job can help founders avoid these issues and maintain a clear professional identity.
+
+9. **Personal Commitments**: Founders might have personal commitments,",,0.0,71.416,correct,
+q11,rag,"According to the research described, 40 percent of entrepreneurial behavior is inherited (nature), meaning it is responsible for 40 percent of entrepreneurial behaviors.",45;7;71;7,0.115,134.874,correct,0.0
+q11,llm,"Research on the inheritance of entrepreneurial behavior in twins is a complex area, and the findings can vary based on different studies and methodologies. However, it's important to note that entrepreneurial behavior is influenced by both genetic and environmental factors, and the extent to which these factors contribute to entrepreneurial behavior can differ.
+
+Studies have suggested that genetics play a role in entrepreneurial behavior, but the exact proportion is not definitively known. Some research indicates that genetic factors may account for about 20-30% of the variance in entrepreneurial behavior. This means that while genetics may predispose individuals to certain traits or tendencies that could lead to entrepreneurship, environmental factors also play a significant role.
+
+For example, studies have found that identical twins (who share 100% of their genes) are more likely to exhibit similar entrepreneurial behaviors than fraternal twins (who share about 50% of their genes). However, even identical twins can exhibit different entrepreneurial behaviors due to environmental influences.
+
+It's also worth noting that the environment can influence the expression of genetic predispositions. For instance, a supportive entrepreneurial culture in a person's environment can encourage them to pursue entrepreneurial ventures even if they have a genetic predisposition against it.
+
+In summary, while genetics do play a role in entrepreneurial behavior, the exact proportion is not definitively known, and environmental factors are also crucial.",,0.0,53.728,refusal_wrong,
+q12,rag,"Відповідь на питання: Black Hat
+
+Джерело: [стор. 128]",128;128;151;152,0.152,117.312,correct,1.0
+q12,llm,"In the Six Thinking Hats method, the hat that represents the devil's advocate or the critical thinking perspective is the Black Thinking Hat. This hat is used to consider alternatives, challenge assumptions, and look at problems from different angles. It encourages a more critical and balanced view of the situation, helping to identify potential flaws or negative aspects that might not be immediately apparent.",,0.0,16.705,correct,
+q13,rag,НЕМАЄ У ДОКУМЕНТІ,,0.114,0.0,refusal_ok,
+q13,llm,"I'm sorry, but I don't have the exact amount of money Clorox paid to acquire Burt's Bees. The acquisition of Burt's Bees by Clorox occurred in 2011, and the total acquisition price was reported to be around $3.5 billion. However, for the most accurate and up-to-date information, I would recommend checking the latest financial reports or news updates from reliable sources.",,0.0,18.49,hallucination,
+q14,rag,НЕМАЄ У ДОКУМЕНТІ,,0.131,0.0,refusal_ok,
+q14,llm,"I don't have the exact number of monthly active users for Evernote, as this information is not publicly disclosed by the company. To get the most accurate and up-to-date information, you would need to refer to Evernote's official reports or seek out the latest data from market research firms that track software usage.",,0.0,14.023,refusal_ok,
+q15,rag,НЕМАЄ У ДОКУМЕНТІ,,0.117,0.0,refusal_ok,
+q15,llm,Warby Parker held its initial public offering (IPO) in 2015.,,0.0,4.9,hallucination,

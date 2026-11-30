@@ -1,0 +1,3 @@
+mode,correctness,hallucination,refusal_ok,false_refusals,citation_acc,t_gen_mean,Hit@5,MRR,t_gen_median
+rag_llama3.2:3b,0.58,0.0,1.0,2,0.0,78.84,1.0,0.9,120.91
+rag_qwen2.5:3b,0.62,0.0,1.0,2,0.8,98.74,1.0,0.9,139.36
